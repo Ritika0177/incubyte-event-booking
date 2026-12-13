@@ -1,3 +1,16 @@
+const prisma = require('../src/utils/prisma');
+
+beforeAll(async () => {
+  await prisma.booking.deleteMany();
+  await prisma.event.deleteMany();
+  await prisma.user.deleteMany();
+});
+
+afterAll(async () => {
+  await prisma.$disconnect();
+});
+
+
 const request = require('supertest');
 const app = require('../src/app');
 
