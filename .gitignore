@@ -1,0 +1,19 @@
+# Node dependencies
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Environment files (never commit secrets)
+.env
+.env.local
+
+# Prisma SQLite database (recreated by migrations)
+*.db
+*.db-journal
+
+# Frontend build output
+frontend/dist/
+
+# OS files
+.DS_Store
+Thumbs.dbcommit-msg.txt
